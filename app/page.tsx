@@ -8,13 +8,14 @@ import { ParticleBackground } from "@/components/particle-background"
 
 const projects = [
   {
-    title: "SGP教育数据可视化平台",
-    company: "青岛研知教育科技公司",
-    period: "2025-02 ~ 2025-09",
-    description: "基于SGP（学生增值评价）模型的教育数据分析与管理系统，为学校提供学生成长轨迹分析、教学质量评估、多维度数据可视化等功能，支持多租户架构。",
-    techStack: ["Vue 3", "TypeScript", "Pinia", "Element Plus", "ECharts", "Vite", "RuoYi-UI"],
-    icon: <BarChart3 className="h-7 w-7" />,
-    href: "/projects/sgp-education-platform",
+    title: "MeetNow会议系统",
+    company: "开源项目",
+    period: "2026-03 ~ 至今",
+    description: "基于Electron与WebRTC开发的跨平台桌面端视频会议应用，集成AI智能助手功能，支持多人P2P音视频通话、屏幕共享、实时聊天、会议录制以及AI实时语音识别。",
+    techStack: ["Electron", "Vue 3", "WebRTC", "Node.js", "WebSocket", "FFmpeg", "Pinia", "FastAPI", "LangChain"],
+    icon: <Video className="h-7 w-7" />,
+    href: "/projects/meetnow",
+    link: "https://gitee.com/yuan-weni/meet.git",
   },
   {
     title: "UTP协同自动化测试平台",
@@ -26,14 +27,13 @@ const projects = [
     href: "/projects/utp-test-platform",
   },
   {
-    title: "MeetNow会议系统",
-    company: "开源项目",
-    period: "2026-03 ~ 至今",
-    description: "基于Electron与WebRTC开发的跨平台桌面端视频会议应用，集成AI智能助手功能，支持多人P2P音视频通话、屏幕共享、实时聊天、会议录制以及AI实时语音识别。",
-    techStack: ["Electron", "Vue 3", "WebRTC", "Node.js", "WebSocket", "FFmpeg", "Pinia", "FastAPI", "LangChain"],
-    icon: <Video className="h-7 w-7" />,
-    href: "/projects/meetnow",
-    link: "https://gitee.com/yuan-weni/meet.git",
+    title: "SGP教育数据可视化平台",
+    company: "青岛研知教育科技公司",
+    period: "2025-02 ~ 2025-09",
+    description: "基于SGP（学生增值评价）模型的教育数据分析与管理系统，为学校提供学生成长轨迹分析、教学质量评估、多维度数据可视化等功能，支持多租户架构。",
+    techStack: ["Vue 3", "TypeScript", "Pinia", "Element Plus", "ECharts", "Vite", "RuoYi-UI"],
+    icon: <BarChart3 className="h-7 w-7" />,
+    href: "/projects/sgp-education-platform",
   },
 ]
 
