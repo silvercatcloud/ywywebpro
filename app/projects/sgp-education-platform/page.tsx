@@ -18,6 +18,7 @@ export default function SGPEducationPlatform() {
   const [currentIndex, setCurrentIndex] = useState(0)
   
   const images = [
+    "/images/sgp/图片0.png",
     "/images/sgp/图片1.png",
     "/images/sgp/图片2.png",
     "/images/sgp/图片3.png",
@@ -102,6 +103,15 @@ export default function SGPEducationPlatform() {
                 <div className="rounded-lg border border-border bg-card p-4">
                   <Carousel className="w-full">
                     <CarouselContent>
+                       <CarouselItem className="basis-full md:basis-1/2 lg:basis-full">
+                        <div className="aspect-video rounded-lg overflow-hidden cursor-pointer" onClick={() => openViewer(0)}>
+                          <img 
+                            src="/images/sgp/图片0.png" 
+                            alt="" 
+                            className="w-full h-full object-contain"
+                          />
+                        </div>
+                      </CarouselItem>
                       {/* 截图1：SGP散点图和区域分布图 */}
                       <CarouselItem className="basis-full md:basis-1/2 lg:basis-full">
                         <div className="aspect-video rounded-lg overflow-hidden cursor-pointer" onClick={() => openViewer(0)}>
